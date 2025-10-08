@@ -1,0 +1,7 @@
+Auto Form Fill/
+├── autofill_app.py
+├── templates/
+    ├── index.html
+    ├── profile.html
+    └── review.html
+

@@ -1,0 +1,13 @@
+langchain_google_genai
+bs4
+langchain
+langchain-core
+openai
+langchain_nvidia_ai_endpoints
+langchain_community
+faiss-cpu
+python-dotenv
+pypdf
+streamlit==1.27.2
+google-generativeai==0.2.0
+Pillow==9.3.0
